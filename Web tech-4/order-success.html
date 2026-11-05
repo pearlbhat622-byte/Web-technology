@@ -1,0 +1,77 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Order Confirmed | Veloura</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div id="site-header"></div>
+
+    <main class="success-page">
+
+        <div class="success-card">
+
+            <div class="success-icon">✓</div>
+
+            <span class="eyebrow">A LITTLE SOMETHING FOR YOU</span>
+
+            <h1>Thank you for your order.</h1>
+
+            <p class="success-message">
+                Your order has been placed successfully!
+                We're so happy you chose Veloura.
+            </p>
+
+            <div class="order-divider"></div>
+
+            <p class="order-label">YOUR ORDER NUMBER</p>
+
+            <h3 id="order-number">VL-000000</h3>
+
+            <p class="order-note">
+                Your lovely finds are getting ready.
+                We hope you enjoy every little detail.
+            </p>
+
+            <div class="success-buttons">
+
+                <a href="products.html" class="continue-btn">
+                    CONTINUE SHOPPING
+                </a>
+
+                <a href="index.html" class="home-btn">
+                    BACK TO HOME
+                </a>
+
+            </div>
+
+            <p class="thank-you">
+                With love, Veloura ♡
+            </p>
+
+        </div>
+
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script>
+        const orderNumber = localStorage.getItem("veloura-order-number");
+
+        if (orderNumber) {
+            document.getElementById("order-number").textContent = orderNumber;
+        }
+    </script>
+
+</body>
+</html>
+```

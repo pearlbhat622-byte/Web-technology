@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Your Bag | Veloura</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <div id="site-header"></div>
+
+    <main class="page-shell">
+
+        <section class="page-banner compact-banner">
+
+            <span class="eyebrow">
+                YOUR PICKS
+            </span>
+
+            <h1>
+                Your <em>shopping bag.</em>
+            </h1>
+
+            <p>
+                Review your items before heading to checkout.
+            </p>
+
+        </section>
+
+
+        <section class="cart-layout">
+
+            <div id="cart-items" class="cart-items"></div>
+
+
+            <aside class="cart-summary">
+
+                <span class="eyebrow">
+                    ORDER SUMMARY
+                </span>
+
+                <h2>
+                    The <em>total.</em>
+                </h2>
+
+
+                <div class="summary-line">
+
+                    <span>Subtotal</span>
+
+                    <strong id="cart-subtotal">₹0</strong>
+
+                </div>
+
+
+                <div class="summary-line">
+
+                    <span>Delivery</span>
+
+                    <strong>Free</strong>
+
+                </div>
+
+
+                <div class="summary-line total-line">
+
+                    <span>Total</span>
+
+                    <strong id="cart-total">₹0</strong>
+
+                </div>
+
+
+                <a href="checkout.html"
+                   class="btn btn-dark full-btn"
+                   id="checkout-link">
+
+                    Continue to checkout ↗
+
+                </a>
+
+
+                <p class="small-note">
+                    Sample project only.
+                    No real transactions are processed.
+                </p>
+
+            </aside>
+
+        </section>
+
+
+        <div id="cart-empty"
+             class="empty-state"
+             hidden>
+
+            <span>✳</span>
+
+            <h2>
+                Your bag is taking a little break.
+            </h2>
+
+            <p>
+                Add a few finds and they will appear here.
+            </p>
+
+            <a class="btn btn-dark" href="products.html">
+                Browse products
+            </a>
+
+        </div>
+
+    </main>
+
+
+    <div id="site-footer"></div>
+
+    <button id="back-to-top">↑</button>
+
+</body>
+</html>

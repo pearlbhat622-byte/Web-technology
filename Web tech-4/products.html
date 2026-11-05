@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shop | Veloura</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <div id="site-header"></div>
+
+    <main class="page-shell">
+
+        <section class="page-banner">
+
+            <span class="eyebrow">
+                THE VELOURA COLLECTION
+            </span>
+
+            <h1>
+                Good things,<br>
+                <em>gathered here.</em>
+            </h1>
+
+            <p>
+                Browse the edit and find a new everyday favourite.
+            </p>
+
+        </section>
+
+
+        <!-- SEARCH AND FILTER -->
+
+        <section class="shop-tools">
+
+            <label class="search-box">
+
+                <span>⌕</span>
+
+                <input
+                    type="search"
+                    id="product-search"
+                    placeholder="Search products by name..."
+                >
+
+            </label>
+
+
+            <div class="filter-buttons" id="category-filters">
+
+                <button class="filter-btn active"
+                        data-category="All">
+                    All
+                </button>
+
+                <button class="filter-btn"
+                        data-category="Electronics">
+                    Electronics
+                </button>
+
+                <button class="filter-btn"
+                        data-category="Clothing">
+                    Clothing
+                </button>
+
+                <button class="filter-btn"
+                        data-category="Accessories">
+                    Accessories
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <p class="result-count" id="result-count"></p>
+
+
+        <!-- PRODUCTS -->
+
+        <div class="product-grid shop-grid" id="all-products"></div>
+
+    </main>
+
+
+    <div id="site-footer"></div>
+
+    <button id="back-to-top">↑</button>
+
+    <div id="modal-root"></div>
+
+</body>
+</html>
