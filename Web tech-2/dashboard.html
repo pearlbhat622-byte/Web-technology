@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Student Portal | GCET Jammu</title>
 <link rel="stylesheet" href="dashboard.css">
+<script src="js/portal.js" defer></script>
+<script src="js/calculator.js" defer></script>
+<script src="js/logout.js" defer></script>
+<script src="js/theme.js" defer></script>
 </head>
 <body>
 <div class="dashboard-page">
@@ -19,6 +23,9 @@
 
     <div class="top-actions">
       <div class="bell">♟</div>
+      <button id="themeToggle" class="theme-toggle">
+    🌙 Dark Mode
+</button>
       <div class="user-box">
         <div class="avatar">👩🏻</div>
         <div class="user-name">Pearl bhat<br><small>Roll No. 2512013⌄</small></div>
@@ -34,7 +41,10 @@
     
       <a class="side-item" href="results.html"><span class="ico">▧</span><span>My Results</span></a>
      
-      <a class="side-item" href="index.html"><span class="ico">↪</span><span>Logout</span></a>
+      <a href="#" class="side-item" id="logoutBtn">
+    <span class="side-icon">↪</span>
+    <span>Logout</span>
+</a>
     </aside>
 
     <main class="main">
@@ -100,6 +110,56 @@
           </div>
         </div>
       </section>
+
+      <!-- STUDENT MARKS CALCULATOR -->
+
+<section class="marks-calculator">
+
+    <h2>Student Marks Calculator</h2>
+
+    <p>Enter your marks in five subjects (out of 100).</p>
+
+    <form id="marksForm">
+
+        <div class="marks-input">
+            <label>Subject 1</label>
+            <input type="number" id="mark1" min="0" max="100"
+                   placeholder="Enter marks" required>
+        </div>
+
+        <div class="marks-input">
+            <label>Subject 2</label>
+            <input type="number" id="mark2" min="0" max="100"
+                   placeholder="Enter marks" required>
+        </div>
+
+        <div class="marks-input">
+            <label>Subject 3</label>
+            <input type="number" id="mark3" min="0" max="100"
+                   placeholder="Enter marks" required>
+        </div>
+
+        <div class="marks-input">
+            <label>Subject 4</label>
+            <input type="number" id="mark4" min="0" max="100"
+                   placeholder="Enter marks" required>
+        </div>
+
+        <div class="marks-input">
+            <label>Subject 5</label>
+            <input type="number" id="mark5" min="0" max="100"
+                   placeholder="Enter marks" required>
+        </div>
+
+        <button type="submit">Calculate Result</button>
+
+        <button type="reset">Reset</button>
+
+    </form>
+
+    <div id="calculatorResult"></div>
+
+</section>
     </main>
   </div>
 </div>

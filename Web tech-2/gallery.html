@@ -6,6 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Government College of engineering and technology-Gallery</title>
     <link rel="stylesheet" href="style.css">
+    <script src="js/theme.js" defer></script>
+    <script src="js/gallery.js" defer></script>
 </head>
 <header>
     <nav class="navbar">
@@ -25,6 +27,9 @@
             <a href="login.html" class="login-btn">
                 Student Login
             </a>
+            <button id="themeToggle" class="theme-toggle">
+    🌙 Dark Mode
+</button>
         </div>
 
     </nav>
@@ -44,5 +49,11 @@
             <img src="images/gallery6.jpg" alt="College Function">
 
         </div>
+
+        <!-- IMAGE LIGHTBOX -->
+<div id="lightbox" class="lightbox">
+    <button id="closeLightbox" class="close-lightbox">&times;</button>
+    <img id="lightboxImage" src="" alt="Enlarged gallery image">
+</div>
 
     </section>

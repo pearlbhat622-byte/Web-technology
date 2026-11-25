@@ -6,6 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Government College of Engineering and Technology - Home</title>
     <link rel="stylesheet" href="style.css">
+    <script src="js/theme.js" defer></script>
+    <script src="js/datetime.js" defer></script>
+    <script src="js/college-info.js" defer></script>
+    <script src="js/navigation.js" defer></script>
 </head>
 
 <body>
@@ -17,6 +21,9 @@
             <img src="images/logo.png" alt="College Logo">
             <h2>Government College of Engineering and Technology, Jammu</h2>
         </div>
+        <button class="menu-toggle" id="menuToggle" type="button">
+    ☰
+</button>
 
         <div class="nav-links">
             <a href="index.html">Home</a>
@@ -28,6 +35,10 @@
             <a href="login.html" class="login-btn">
                 Student login
             </a>
+
+            <button id="themeToggle" class="theme-toggle">
+    🌙 Dark Mode
+</button>
         </div>
 
     </nav>
@@ -50,9 +61,26 @@
             for overall development.
         </p>
 
-        <a href="about.html" class="button">
-            Explore College
-        </a>
+        <!-- LIVE DATE AND TIME -->
+<div class="datetime-box">
+    <p id="currentDate"></p>
+    <h3 id="currentTime"></h3>
+</div>
+
+        <a href="about.html" class="college-btn">Explore College</a>
+
+        <button id="infoToggleBtn" type="button">
+    Show College Information
+</button>
+
+<div id="collegeInfo" class="college-info" style="display: none;">
+    <h3>About Our College</h3>
+    <p>
+        Government College of Engineering and Technology, Jammu
+        is committed to providing quality engineering education
+        and encouraging innovation, learning and overall development.
+    </p>
+</div>
 
     </div>
 

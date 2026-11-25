@@ -613,3 +613,91 @@ body {
         margin: 10px;
     }
 }
+.theme-toggle {
+    padding: 9px 14px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 13px;
+    white-space: nowrap;
+    margin-right: 15px;
+}
+/* DARK MODE */
+
+body.dark-mode {
+    background-color: #181818;
+    color: #f5f5f5;
+}
+
+body.dark-mode header {
+    background-color: #242424;
+    color: white;
+}
+
+body.dark-mode aside,
+body.dark-mode .sidebar {
+    background-color: #242424;
+    color: white;
+}
+
+body.dark-mode main,
+body.dark-mode .main-content {
+    background-color: #181818;
+    color: white;
+}
+
+body.dark-mode section,
+body.dark-mode .card,
+body.dark-mode .profile-container,
+body.dark-mode .marks-calculator {
+    background-color: #292929;
+    color: white;
+}
+
+body.dark-mode p,
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode label {
+    color: inherit;
+}
+
+.theme-toggle {
+    padding: 9px 15px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+/* ===== RESULTS DARK MODE FIX ===== */
+
+body.dark-mode .main-content {
+    background: #181818 !important;
+    color: white;
+}
+
+body.dark-mode .main-content h1 {
+    color: white !important;
+}
+
+body.dark-mode .result-card,
+body.dark-mode .cgpa-section {
+    background: #292929 !important;
+    color: white !important;
+    border-color: #444;
+}
+
+body.dark-mode .result-info,
+body.dark-mode .cgpa-section h2 {
+    color: white !important;
+}
+
+body.dark-mode .summary-label,
+body.dark-mode .summary-value {
+    background: #333 !important;
+    color: white !important;
+    border-color: #555;
+}
+
+body.dark-mode .summary-row {
+    border-color: #555;
+}

@@ -6,6 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Government College of engineering and technology-admission</title>
     <link rel="stylesheet" href="style.css">
+    <script src="js/validation.js" defer></script>
+    <script src="js/theme.js" defer></script>
 </head>
 <header>
     <nav class="navbar">
@@ -25,6 +27,9 @@
             <a href="login.html" class="login-btn">
                 Student Login
             </a>
+            <button id="themeToggle" class="theme-toggle">
+    🌙 Dark Mode
+</button>
         </div>
 
     </nav>
@@ -36,39 +41,42 @@
 
     <h1>Student Admission Form</h1>
 
-    <form action="submit.html" method="get">
+        
+<form id="admissionForm" novalidate>
 
-        <label>Full Name</label>
-        <input type="text" placeholder="Enter your name" required>
+    <label>Full Name</label>
+    <input type="text" id="name" placeholder="Enter your name">
 
-        <label>Email</label>
-        <input type="email" placeholder="Enter your email" required>
+    <label>Email</label>
+    <input type="email" id="email" placeholder="Enter your email">
 
-        <label>Date of Birth</label>
-        <input type="date" required>
+    <label>Date of Birth</label>
+    <input type="date" id="dob">
 
-        <label>Mobile Number</label>
-        <input type="tel" placeholder="Enter mobile number" required>
+    <label>Mobile Number</label>
+    <input type="tel" id="mobile" placeholder="Enter mobile number">
 
-        <label>Course</label>
+    <label>Course</label>
 
-        <select required>
-            <option value="">Select Course</option>
-            <option>B.Tech Computer Science</option>
-            <option>B.Tech Electronics</option>
-            <option>B.Tech Mechanical</option>
-            <option>B.Tech Civil</option>
-        </select>
+    <select id="course">
+        <option value="">Select Course</option>
+        <option value="B.Tech Computer Science">B.Tech Computer Science</option>
+        <option value="B.Tech Electronics">B.Tech Electronics</option>
+        <option value="B.Tech Mechanical">B.Tech Mechanical</option>
+        <option value="B.Tech Civil">B.Tech Civil</option>
+    </select>
 
-        <label>Address</label>
+    <label>Address</label>
 
-        <textarea rows="5" placeholder="Enter your address"></textarea>
+    <textarea id="address" rows="5" placeholder="Enter your address"></textarea>
 
-        <div class="form-buttons">
-            <button type="submit">Submit</button>
-            <button type="reset">Reset</button>
-        </div>
+    <p id="admissionMessage"></p>
 
-    </form>
+    <div class="form-buttons">
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </div>
+
+</form>
 
 </section>

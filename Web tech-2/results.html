@@ -5,6 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Results | GCET Jammu</title>
     <link rel="stylesheet" href="results.css">
+    <script src="js/results.js" defer></script>
+    <script src="js/logout.js" defer></script>
+    <script src="js/theme.js" defer></script>
+
 </head>
 
 <body>
@@ -34,6 +38,9 @@
             <div class="notification">
                 ♟
             </div>
+            <button id="themeToggle" class="theme-toggle">
+    🌙 Dark Mode
+</button>
 
             <div class="student-profile">
                 <div class="profile-pic">
@@ -41,8 +48,8 @@
                 </div>
 
                 <div class="student-info">
-                    <h3>Pearl bhat</h3>
-                    <p>Roll No. 2512013</p>
+                    <h3 id="resultStudentName">Pearl Bhat</h3>
+<p id="resultStudentRoll">Roll No. 2512013</p>
                 </div>
 
                 <div class="dropdown">
@@ -80,11 +87,10 @@
                 <span>My Results</span>
             </a>
 
-            <a href="index.html" class="nav-item">
-                <span class="nav-icon">↪</span>
-                <span>Logout</span>
-            </a>
-
+            <a href="#" class="nav-item" id="logoutBtn">
+    <span class="nav-icon">↪</span>
+    <span>Logout</span>
+</a>
         </nav>
 
     </aside>
@@ -97,7 +103,7 @@
 
 
         <!-- 3rd SEMESTER -->
-        <div class="result-card">
+        <div id="resultsContainer">
 
             <div class="semester-box semester-3">
                 <strong>3rd</strong>
@@ -122,7 +128,7 @@
 
 
         <!-- 2nd SEMESTER -->
-        <div class="result-card">
+        <div class="resultsContainer">
 
             <div class="semester-box semester-2">
                 <strong>2nd</strong>
@@ -147,7 +153,7 @@
 
 
         <!-- 1st SEMESTER -->
-        <div class="result-card">
+        <div class="resultSContainer">
 
             <div class="semester-box semester-1">
                 <strong>1st</strong>
@@ -172,33 +178,33 @@
 
 
         <!-- CGPA SUMMARY -->
-        <section class="cgpa-section">
+<section class="cgpa-section">
 
-            <h2>
-                <span class="summary-icon">▥</span>
-                CGPA Summary
-            </h2>
+    <h2>
+        <span class="summary-icon">▥</span>
+        CGPA Summary
+    </h2>
 
-            <div class="summary-table">
+    <div class="summary-table">
 
-                <div class="summary-row">
-                    <div class="summary-label">Total Semesters</div>
-                    <div class="summary-value">3</div>
-                </div>
+        <div class="summary-row">
+            <div class="summary-label">Total Semesters</div>
+            <div class="summary-value" id="totalSemesters">1</div>
+        </div>
 
-                <div class="summary-row">
-                    <div class="summary-label">Current CGPA</div>
-                    <div class="summary-value">7.90</div>
-                </div>
+        <div class="summary-row">
+            <div class="summary-label">Current CGPA</div>
+            <div class="summary-value" id="currentCGPA">0.00</div>
+        </div>
 
-                <div class="summary-row">
-                    <div class="summary-label">Overall Percentage</div>
-                    <div class="summary-value">76.3%</div>
-                </div>
+        <div class="summary-row">
+            <div class="summary-label">Overall Percentage</div>
+            <div class="summary-value" id="overallPercentage">0%</div>
+        </div>
 
-            </div>
+    </div>
 
-        </section>
+</section>
 
     </main>
 

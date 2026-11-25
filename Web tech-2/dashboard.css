@@ -631,3 +631,143 @@ a {
         grid-template-columns: 1fr;
     }
 }
+/* MARKS CALCULATOR */
+
+.marks-calculator {
+    background: white;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.marks-calculator h2 {
+    margin-bottom: 10px;
+}
+
+.marks-input {
+    margin: 15px 0;
+}
+
+.marks-input label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.marks-input input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.marks-calculator button {
+    padding: 10px 18px;
+    margin: 10px 5px 0 0;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#calculatorResult {
+    margin-top: 20px;
+    font-weight: 600;
+}
+.theme-toggle {
+    padding: 9px 14px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 13px;
+    white-space: nowrap;
+    margin-right: 15px;
+}
+/* DARK MODE */
+
+body.dark-mode {
+    background-color: #181818;
+    color: #f5f5f5;
+}
+
+body.dark-mode header {
+    background-color: #242424;
+    color: white;
+}
+
+body.dark-mode aside,
+body.dark-mode .sidebar {
+    background-color: #242424;
+    color: white;
+}
+
+body.dark-mode main,
+body.dark-mode .main-content {
+    background-color: #181818;
+    color: white;
+}
+
+body.dark-mode section,
+body.dark-mode .card,
+body.dark-mode .profile-container,
+body.dark-mode .marks-calculator {
+    background-color: #292929;
+    color: white;
+}
+
+body.dark-mode p,
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode label {
+    color: inherit;
+}
+
+.theme-toggle {
+    padding: 9px 15px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+/* ===== DASHBOARD DARK MODE FIX ===== */
+
+body.dark-mode .main {
+    background: #181818 !important;
+    color: #f5f5f5;
+}
+
+body.dark-mode .welcome h1,
+body.dark-mode .welcome p,
+body.dark-mode .panel-title,
+body.dark-mode .info-row,
+body.dark-mode .info-row b,
+body.dark-mode .info-row span,
+body.dark-mode .notice b {
+    color: #f5f5f5 !important;
+}
+
+body.dark-mode .panel {
+    background: #292929 !important;
+    border-color: #444;
+}
+
+body.dark-mode .stat {
+    background: #292929 !important;
+    border-color: #444;
+}
+
+body.dark-mode .stat h4,
+body.dark-mode .stat strong,
+body.dark-mode .stat .sicon {
+    color: #f5f5f5 !important;
+}
+
+body.dark-mode .meta,
+body.dark-mode .notice small {
+    color: #ccc !important;
+}
+
+body.dark-mode .info-row,
+body.dark-mode .panel-head {
+    border-color: #444;
+}
