@@ -1,0 +1,229 @@
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+
+/* BACKGROUND */
+
+.register-page {
+    min-height: 100vh;
+
+    background-image: url("images/college.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    padding: 40px 20px;
+
+    position: relative;
+}
+
+.register-page::before {
+    content: "";
+
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.55);
+
+    backdrop-filter: blur(3px);
+}
+
+
+/* MAIN CONTAINER */
+
+.register-container {
+    width: 100%;
+    max-width: 650px;
+
+    margin: auto;
+
+    position: relative;
+    z-index: 1;
+}
+
+
+/* HEADING */
+
+.register-heading {
+    text-align: center;
+    color: white;
+
+    margin-bottom: 25px;
+}
+
+.register-heading img {
+    width: 90px;
+    height: 90px;
+
+    object-fit: contain;
+
+    margin-bottom: 10px;
+}
+
+.register-heading h1 {
+    font-size: 23px;
+    line-height: 1.4;
+}
+
+.register-heading p {
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+
+/* CARD */
+
+.register-card {
+    background: white;
+
+    padding: 35px 45px;
+
+    border-radius: 8px;
+
+    box-shadow: 0 10px 35px rgba(0,0,0,0.25);
+}
+
+.register-card h2 {
+    text-align: center;
+
+    color: #25352D;
+
+    font-size: 29px;
+}
+
+.underbar {
+    width: 65px;
+    height: 4px;
+
+    background: #6FAF9F;
+
+    border-radius: 5px;
+
+    margin: 12px auto 30px;
+}
+
+
+/* FORM */
+
+.form-group {
+    margin-bottom: 19px;
+}
+
+.form-group label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-weight: bold;
+
+    color: #25352D;
+}
+
+.form-group input,
+.form-group select {
+
+    width: 100%;
+    height: 45px;
+
+    padding: 0 13px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 5px;
+
+    font-size: 14px;
+
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+
+    border-color: #25352D;
+
+    box-shadow: 0 0 0 2px rgba(111,175,159,0.2);
+}
+
+
+/* PASSWORD STRENGTH */
+
+#strengthMessage {
+    display: block;
+    margin-top: 7px;
+    font-weight: bold;
+}
+
+
+/* MESSAGE */
+
+#registerMessage {
+    text-align: center;
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+
+/* BUTTON */
+
+.register-card button {
+
+    width: 100%;
+    height: 50px;
+
+    border: none;
+    border-radius: 5px;
+
+    background: #25352D;
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.25s;
+}
+
+.register-card button:hover {
+    background: #6FAF9F;
+    transform: translateY(-2px);
+}
+
+
+/* LOGIN LINK */
+
+.login-link {
+    text-align: center;
+    margin-top: 22px;
+    color: #444;
+}
+
+.login-link a {
+    color: #25352D;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+/* MOBILE */
+
+@media(max-width: 600px) {
+
+    .register-card {
+        padding: 28px 20px;
+    }
+
+    .register-heading h1 {
+        font-size: 19px;
+    }
+
+}
