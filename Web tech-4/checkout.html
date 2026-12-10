@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | Veloura</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <div id="site-header"></div>
+
+    <main class="page-shell">
+
+        <section class="page-banner compact-banner">
+
+            <span class="eyebrow">
+                ALMOST YOURS
+            </span>
+
+            <h1>
+                Demo <em>checkout.</em>
+            </h1>
+
+            <p>
+                Enter sample details to test the checkout flow.
+            </p>
+
+        </section>
+
+
+        <section class="checkout-layout">
+
+            <form id="checkout-form"
+                  class="contact-form">
+
+                <span class="eyebrow">
+                    DELIVERY DETAILS
+                </span>
+
+                <h2>
+                    Where should it <em>go?</em>
+                </h2>
+
+
+                <label>
+                    Full name
+
+                    <input
+                        id="checkout-name"
+                        required
+                        placeholder="Your full name"
+                    >
+
+                </label>
+
+
+                <label>
+                    Email address
+
+                    <input
+                        id="checkout-email"
+                        type="email"
+                        required
+                        placeholder="you@example.com"
+                    >
+
+                </label>
+
+
+                <label>
+                    Delivery address
+
+                    <textarea
+                        id="checkout-address"
+                        rows="3"
+                        required
+                        placeholder="House, street, city, PIN code">
+                    </textarea>
+
+                </label>
+
+
+                <div class="form-row">
+
+                    <label>
+                        City
+
+                        <input id="checkout-city" required>
+
+                    </label>
+
+
+                    <label>
+                        PIN code
+
+                        <input
+                            id="checkout-pin"
+                            required
+                            pattern="[0-9]{6}"
+                            maxlength="6"
+                            placeholder="6 digits"
+                        >
+
+                    </label>
+
+                </div>
+
+
+                <button class="btn btn-dark" type="submit">
+                    Place demo order ↗
+                </button>
+
+
+                <p id="checkout-feedback"
+                   class="form-feedback"
+                   role="status">
+                </p>
+
+            </form>
+
+
+            <aside class="cart-summary">
+
+                <span class="eyebrow">
+                    YOUR ORDER
+                </span>
+
+                <h2>
+                    Order <em>summary.</em>
+                </h2>
+
+
+                <div id="checkout-items"></div>
+
+
+                <div class="summary-line total-line">
+
+                    <span>Total</span>
+
+                    <strong id="checkout-total">₹0</strong>
+
+                </div>
+
+
+                <p class="small-note">
+                    This is a front-end demonstration.
+                    No payment gateway or real order is involved.
+                </p>
+
+            </aside>
+
+        </section>
+
+    </main>
+
+
+    <div id="site-footer"></div>
+
+    <button id="back-to-top">↑</button>
+
+</body>
+</html>
