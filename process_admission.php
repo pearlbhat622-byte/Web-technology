@@ -1,4 +1,13 @@
 <?php
+session_start();
+
+if (
+    !isset($_POST["csrf_token"], $_SESSION["csrf_token"]) ||
+    !hash_equals($_SESSION["csrf_token"], $_POST["csrf_token"])
+) {
+    http_response_code(403);
+    die("Invalid security token.");
+}
 
 // Display errors during development
 mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);

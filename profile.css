@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 /* =========================================
    RESET
 ========================================= */
@@ -676,21 +675,4 @@ body.dark-mode .edit-box {
 body.dark-mode .edit-box h2,
 body.dark-mode .edit-box label {
     color: white !important;
-=======
-h1{ color: brown;}
-h2{ color: burlywood}
-h3{ color: brown;}
-body { background-color: lavenderblush;}
-table {
-	border-color:brown;
-    border-width: 2px;
-    border-style: solid;
-    background-color: pink;
-}
-th {
-    color: brown;
-}
-image {
-    border-color: brown;
->>>>>>> 10becb7b06fb68655847e268733d87749010f4b6
 }
